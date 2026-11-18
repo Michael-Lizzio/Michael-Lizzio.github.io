@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://michaeljlizzio.pages.dev/sitemap.xml
+Sitemap: https://michaeljlizzio.com/sitemap.xml
